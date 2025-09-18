@@ -1,0 +1,20 @@
+<div class="sidebar">
+    <div class="search_box">
+        
+        <input type="text" id="search_input" class="search_input">
+        <button id="search_btn"><i class="fa fa-search"></i></button>
+
+        <button id="add_friend" style="display:none">Add Friend</button>
+        <button id="chat_friend" style="display:none">Chat</button>
+    </div>
+
+    <ul class="friends">
+        <% for(let friend of friends) { %>
+        <li id="<%= friend %>">
+            <span class="friend_name"><%= friend %></span> 
+        
+            <button onclick="openChatRoom('<%= friend %>')">chat</button>
+        </li>
+        <% } %>
+    </ul>
+</div>
